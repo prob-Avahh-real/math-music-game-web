@@ -39,3 +39,27 @@ build/
 
 # Logs
 *.log
+
+# Hygiene & build artifacts
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+.npm-cache/
+.build/
+DerivedData/
+.gradle/
+android/app/build/
+**/android/app/build/
+android/.gradle/
+**/android/.gradle/
+shared/build/
+**/shared/build/
+composeApp/build/
+**/composeApp/build/
+.expo/
+.flutter-plugins
+.flutter-plugins-dependencies
+*.apk
+*.aab
+*.ipa
